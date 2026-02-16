@@ -1,0 +1,7 @@
+The quick brown fox jumps over the lazy dog.
+Hello world! This is a test file.
+I am a student. We have cats and dogs.
+One two three four five six seven.
+A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+Short words: hi, no, yes, cat, dog, bird, fish, book.
+Programming is very interesting and fun.
